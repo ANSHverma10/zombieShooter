@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Build 2D Shooter",
+        "type": "shell",
+        "command": "g++",
+        "args": [
+          "-o", "2DShooter.exe",
+          "src/main.cpp",
+          "src/game.cpp",
+          "src/player.cpp",
+          "src/zombie.cpp",
+          "src/bullet.cpp",
+          "-Iinclude",
+          "-lbgi", "-lgdi32", "-lcomdlg32", "-luuid", "-loleaut32", "-lole32", "-lwinmm"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "problemMatcher": [],
+        "detail": "Builds the 2D Shooter Game"
+      }
+    ]
+  }
