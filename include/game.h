@@ -1,8 +1,6 @@
 #ifndef GAME_H
 #define GAME_H
 
-#include <vector>
-#include <string>
 #include <graphics.h>
 #include "Player.h"
 #include "Zombie.h"
@@ -10,15 +8,29 @@
 #include "Particle.h"
 #include "PowerUp.h"
 
+#define MAX_ZOMBIES 50
+#define MAX_BULLETS 30
+#define MAX_PARTICLES 100
+#define MAX_POWERUPS 5
+
 enum GameState { MENU, PLAYING, PAUSED, GAME_OVER, VICTORY };
 
 class Game {
 private:
     Player* player;
-    std::vector<Zombie*> zombies;
-    std::vector<Bullet*> bullets;
-    std::vector<Particle*> particles;
-    std::vector<PowerUp*> powerups;
+    
+    Zombie* zombies[MAX_ZOMBIES];
+    int zombieCount;
+    
+    Bullet* bullets[MAX_BULLETS];
+    int bulletCount;
+    
+    Particle* particles[MAX_PARTICLES];
+    int particleCount;
+    
+    PowerUp* powerups[MAX_POWERUPS];
+    int powerupCount;
+
     GameState state;
 
     int score;

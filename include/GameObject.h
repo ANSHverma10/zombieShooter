@@ -40,7 +40,7 @@ public:
         
         float distX = center.x - testX;
         float distY = center.y - testY;
-        float distance = std::sqrt((distX * distX) + (distY * distY));
+        float distance = sqrt((distX * distX) + (distY * distY));
         
         return distance <= radius;
     }

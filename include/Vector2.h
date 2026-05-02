@@ -28,7 +28,7 @@ struct Vector2 {
     }
 
     float magnitude() const {
-        return std::sqrt(x * x + y * y);
+        return sqrt(x * x + y * y);
     }
 
     Vector2 normalized() const {
@@ -40,7 +40,7 @@ struct Vector2 {
     }
     
     float distance(const Vector2& other) const {
-        return std::sqrt(std::pow(x - other.x, 2) + std::pow(y - other.y, 2));
+        return sqrt(pow(x - other.x, 2) + pow(y - other.y, 2));
     }
 };
 
